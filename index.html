@@ -1,253 +1,616 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Spy Performance</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Spy Performance: strength & conditioning, physiotherapy, sports rehabilitation, post-operative care and yoga for all ages.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@500&display=swap">
-<style>
-/* Layout: athletic training-floor feel — ink bands alternate with chalk panels; a "lane line" motif marks progress through rehab phases. */
-:root{
-  --chalk:#F4F6FB;
-  --paper:#FFFFFF;
-  --ink:#23262F;
-  --ink-2:#4B5263;
-  --line:#DCE1EE;
-  --signal:#8EADE8;
-  --teal:#3F63B8;
-  --teal-soft:#E6ECF9;
-  --band:#4A69B6;
-  --band-fg:#FFFFFF;
-  --band-mute:#E3EAFB;
-  --band-accent:#D6E4FF;
-  --display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
-  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --chalk:#12151F;--paper:#1A1F2D;--ink:#E9EDF7;--ink-2:#AEB7CE;--line:#2B3347;
-  --signal:#8EADE8;--teal:#8FB0F0;--teal-soft:#1D2740;--band:#24345F;--band-fg:#FFFFFF;--band-mute:#C9D4F0;--band-accent:#A9C2F5;color-scheme:dark}}
-:root[data-theme="dark"]{
-  --chalk:#12151F;--paper:#1A1F2D;--ink:#E9EDF7;--ink-2:#AEB7CE;--line:#2B3347;
-  --signal:#8EADE8;--teal:#8FB0F0;--teal-soft:#1D2740;--band:#24345F;--band-fg:#FFFFFF;--band-mute:#C9D4F0;--band-accent:#A9C2F5;color-scheme:dark}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Spy Performance</title>
+  <meta name="description" content="Spy Performance: strength & conditioning, physiotherapy, sports rehabilitation, return to sport, injury prevention, sports massage, cupping & needling, geriatric strengthening, neuro physiotherapy, post-op care, home care and yoga.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@500&display=swap">
+  <style>
+    :root {
+      color-scheme: light;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      --chalk: #F3F4F6;
+      --paper: #FFFFFF;
+      --ink: #22262E;
+      --ink-2: #525966;
+      --line: #D8DCE3;
+      --signal: #8A9BB0;
+      --slate: #475569;
+      --slate-soft: #E5E9EF;
+      --band: #2C3542;
+      --band-fg: #F4F5F7;
+      --band-mute: #B7C0CC;
+      --band-accent: #C7D0DC;
+      --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+      --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+    }
 
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{background:var(--chalk);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.6}
-.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;letter-spacing:.005em;text-wrap:balance;margin:0}
-h2{font-size:clamp(2.4rem,5.5vw,4rem);font-weight:800}
-h3{font-size:1.6rem;font-weight:700}
-p{margin:0}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
-.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
-.lede{font-size:1.125rem;color:var(--ink-2);max-width:60ch}
-section{padding-block:clamp(64px,9vw,112px)}
-.sec-head{display:grid;gap:14px;margin-bottom:48px;max-width:760px}
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --chalk: #14171D;
+        --paper: #1B1F27;
+        --ink: #E5E8EE;
+        --ink-2: #9FA8B8;
+        --line: #2A303C;
+        --signal: #7C8FA6;
+        --slate: #94A3B8;
+        --slate-soft: #222731;
+        --band: #1B2028;
+        --band-fg: #ECEEF2;
+        --band-mute: #A4AEBC;
+        --band-accent: #C3CCD8;
+        color-scheme: dark;
+      }
+    }
 
-/* header */
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--band)}
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--band);color:var(--band-fg)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.mark{height:42px;width:auto;flex:none;background:#fff;border-radius:6px;padding:2px;object-fit:contain}
-.brand b{font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:.04em;text-transform:uppercase;line-height:1}
-.brand span{display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.22em;color:var(--band-mute);text-transform:uppercase}
-nav.links{display:flex;gap:26px;align-items:center}
-nav.links a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--band-mute)}
-nav.links a:hover{color:var(--band-fg)}
-.btn{display:inline-flex;align-items:center;gap:8px;font:600 1rem/1 var(--body);padding:14px 22px;border-radius:4px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-signal{background:var(--signal);color:#1B2240}
-.btn-ghost{border-color:currentColor;background:transparent;color:inherit}
-nav.links .btn{color:#1B2240;padding:10px 16px}
-.menu-btn{display:none;background:none;border:2px solid var(--band-mute);color:var(--band-fg);border-radius:4px;padding:8px 12px;font:600 .9rem var(--body);cursor:pointer}
-@media (max-width:860px){
-  .menu-btn{display:block}
-  nav.links{position:absolute;left:0;right:0;top:100%;background:var(--band);flex-direction:column;align-items:stretch;gap:0;padding:8px max(16px,env(safe-area-inset-right,0px)) 18px max(16px,env(safe-area-inset-left,0px));border-top:1px solid #6580C8}
-  nav.links:not(.open){display:none}
-  nav.links a{padding:12px 0;font-size:1.05rem}
-  nav.links .btn{justify-content:center;margin-top:8px;padding:14px}
-}
+    :root[data-theme="dark"] {
+      --chalk: #14171D;
+      --paper: #1B1F27;
+      --ink: #E5E8EE;
+      --ink-2: #9FA8B8;
+      --line: #2A303C;
+      --signal: #7C8FA6;
+      --slate: #94A3B8;
+      --slate-soft: #222731;
+      --band: #1B2028;
+      --band-fg: #ECEEF2;
+      --band-mute: #A4AEBC;
+      --band-accent: #C3CCD8;
+      color-scheme: dark;
+    }
 
-/* hero */
-.hero{background:var(--band);color:var(--band-fg);position:relative;overflow:hidden;padding-block:clamp(56px,8vw,104px) 0;isolation:isolate}
-.hero-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.70;pointer-events:none;z-index:-2}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(74,105,182,.68) 0%,rgba(74,105,182,.84) 100%);pointer-events:none;z-index:-1}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hero::after{background:linear-gradient(180deg,rgba(36,52,95,.74) 0%,rgba(36,52,95,.88) 100%)}}
-:root[data-theme="dark"] .hero::after{background:linear-gradient(180deg,rgba(36,52,95,.74) 0%,rgba(36,52,95,.88) 100%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end}
-.hero h1{font-size:clamp(3.4rem,10vw,8rem);font-weight:800}
-.hero h1 em{font-style:normal;color:var(--band-accent)}
-.hero .lede{color:var(--band-mute);margin-top:24px}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.lanes{position:absolute;inset:0;pointer-events:none;opacity:.5;background:repeating-linear-gradient(90deg,transparent 0 119px,#5775C0 119px 120px)}
-.hero-card{background:#3A57A3;border:1px solid #6F8BD0;border-radius:6px;padding:24px;display:grid;gap:16px;margin-bottom:56px}
-.hero-card .eyebrow{color:var(--signal)}
-.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.hero-card li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #7F9AD8;padding-bottom:10px;font-size:.95rem}
-.hero-card li:last-child{border:0;padding:0}
-.hero-card li span:last-child{font-family:var(--mono);font-size:.78rem;color:var(--band-mute);white-space:nowrap}
-.ticker{position:relative;border-top:1px solid #6580C8;margin-top:8px}
-.ticker .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;padding-block:18px;font-family:var(--display);font-weight:600;text-transform:uppercase;font-size:1.15rem;letter-spacing:.04em;color:var(--band-mute)}
-.ticker i{font-style:normal;color:var(--band-accent)}
-@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:32px}.hero-card{margin-bottom:40px}}
-@media (prefers-reduced-motion:reduce){.hero-bg-video,.hero::after{display:none}}
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; animation: none !important; }
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--chalk);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    img { max-width: 100%; }
+    [hidden]:not([hidden=until-found i]) { display: none !important; }
+    .wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding-left: max(16px, env(safe-area-inset-left, 0px));
+      padding-right: max(16px, env(safe-area-inset-right, 0px));
+    }
+    h1, h2, h3 {
+      font-family: var(--display);
+      text-transform: uppercase;
+      line-height: .95;
+      letter-spacing: .01em;
+      text-wrap: balance;
+      margin: 0;
+    }
+    h2 { font-size: clamp(2.3rem, 5vw, 3.8rem); font-weight: 800; }
+    h3 { font-size: 1.45rem; font-weight: 700; }
+    p { margin: 0; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: .75rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--slate);
+    }
+    .lede { font-size: 1.1rem; color: var(--ink-2); max-width: 62ch; }
+    section { padding-block: clamp(60px, 8vw, 104px); }
+    .sec-head { display: grid; gap: 12px; margin-bottom: 40px; max-width: 760px; }
 
-/* audiences */
-.aud{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.aud article{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:28px;display:grid;gap:12px;align-content:start}
-.aud .tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
-.aud h3{font-size:2rem}
-.aud ul{margin:4px 0 0;padding-left:18px;color:var(--ink-2);display:grid;gap:4px}
-.aud .bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
-.aud .bar b{display:block;height:100%;background:var(--teal)}
-@media (max-width:900px){.aud{grid-template-columns:1fr}}
+    /* Header */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0 0 auto;
+      height: env(safe-area-inset-top, 0px);
+      z-index: 60;
+      background: var(--band);
+    }
+    header.top {
+      position: sticky;
+      top: env(safe-area-inset-top, 0px);
+      z-index: 50;
+      background: var(--band);
+      color: var(--band-fg);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    header.top .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-block: 14px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .mark {
+      height: 42px;
+      width: auto;
+      flex: none;
+      background: #F4F5F7;
+      border-radius: 6px;
+      padding: 2px;
+      object-fit: contain;
+    }
+    .brand b {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 1.5rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .brand span {
+      display: block;
+      font-family: var(--mono);
+      font-size: .6rem;
+      letter-spacing: .2em;
+      color: var(--band-mute);
+      text-transform: uppercase;
+    }
+    nav.links { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; }
+    nav.links a {
+      text-decoration: none;
+      font-weight: 500;
+      font-size: .95rem;
+      color: var(--band-mute);
+    }
+    nav.links a:hover { color: var(--band-fg); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font: 600 .98rem/1 var(--body);
+      padding: 13px 20px;
+      border-radius: 4px;
+      border: 2px solid transparent;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform .15s, background .15s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-signal { background: var(--signal); color: #161A20; }
+    .btn-ghost { border-color: currentColor; background: transparent; color: inherit; }
+    nav.links .btn { color: #161A20; padding: 10px 15px; }
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 2px solid var(--band-mute);
+      color: var(--band-fg);
+      border-radius: 4px;
+      padding: 8px 12px;
+      font: 600 .9rem var(--body);
+      cursor: pointer;
+    }
+    @media (max-width: 920px) {
+      .menu-btn { display: block; }
+      nav.links {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        background: var(--band);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px max(16px, env(safe-area-inset-right, 0px)) 18px max(16px, env(safe-area-inset-left, 0px));
+        border-top: 1px solid rgba(255,255,255,.1);
+      }
+      nav.links:not(.open) { display: none; }
+      nav.links a { padding: 12px 0; font-size: 1.05rem; }
+      nav.links .btn { margin-top: 8px; padding: 14px; }
+    }
 
-/* services */
-.services{background:var(--paper);border-block:1px solid var(--line)}
-.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:0;border-top:2px solid var(--ink)}
-.svc{padding:28px 24px 32px;border-bottom:1px solid var(--line);display:grid;gap:12px;align-content:start;min-width:0}
-.svc + .svc{border-left:1px solid var(--line)}
-.svc .ic{width:44px;height:44px;border-radius:6px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center}
-.svc .ic svg{width:24px;height:24px}
-.svc p{color:var(--ink-2)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.chip{font-family:var(--mono);font-size:.72rem;padding:5px 9px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);white-space:nowrap}
-@media (max-width:640px){.svc + .svc{border-left:0}}
+    /* Hero + Background Video */
+    .hero {
+      background: var(--band);
+      color: var(--band-fg);
+      position: relative;
+      overflow: hidden;
+      padding-block: clamp(56px, 8vw, 100px) clamp(56px, 7vw, 88px);
+      isolation: isolate;
+    }
+    .hero-bg-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: .75;
+      pointer-events: none;
+      z-index: -2;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(28, 34, 43, .72) 0%, rgba(24, 29, 36, .88) 100%);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .lanes {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: .22;
+      background: repeating-linear-gradient(90deg, transparent 0 119px, #7A8696 119px 120px);
+    }
+    .hero .wrap {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .hero h1 { font-size: clamp(3.3rem, 9.5vw, 7.6rem); font-weight: 800; }
+    .hero h1 em { font-style: normal; color: var(--band-accent); }
+    .hero .lede { color: var(--band-mute); margin-top: 22px; }
+    .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .hero-logo {
+      margin: 0;
+      background: #F4F5F7;
+      border-radius: 6px;
+      padding: clamp(24px, 4vw, 44px);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, .28);
+    }
+    .hero-logo img { display: block; width: 100%; max-width: 400px; height: auto; }
+    @media (max-width: 860px) {
+      .hero .wrap { grid-template-columns: 1fr; gap: 28px; }
+      .hero-logo img { max-width: 280px; }
+    }
 
-/* pathway */
-.pathway{background:var(--band);color:var(--band-fg)}
-.pathway .eyebrow{color:var(--band-accent)}
-.pathway .lede{color:var(--band-mute)}
-.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:8px}
-.phase{padding:28px 24px 8px 0;display:grid;gap:10px;align-content:start;position:relative;min-width:0}
-.phase::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:#6580C8}
-.phase.on::before{background:var(--band-accent)}
-.phase .n{font-family:var(--mono);font-size:.78rem;color:var(--band-accent);letter-spacing:.1em}
-.phase h3{font-size:2.1rem}
-.phase p{color:var(--band-mute);font-size:.95rem}
-.phase .crit{font-family:var(--mono);font-size:.72rem;color:var(--band-fg);border:1px solid #7F9AD8;border-radius:4px;padding:8px 10px;line-height:1.5}
-.phase .crit b{color:var(--band-accent);font-weight:500}
-.note{margin-top:40px;color:var(--band-mute);font-size:.9rem;max-width:70ch}
-@media (max-width:900px){.phases{grid-template-columns:1fr 1fr;row-gap:28px}}
-@media (max-width:560px){.phases{grid-template-columns:1fr}.phase{padding-right:0}}
+    /* About */
+    .mission { padding-block: clamp(52px, 7vw, 88px); }
 
-/* conditions */
-.cond{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
-.cond h4{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin:0 0 12px;font-weight:500}
-.cond ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.cond li{padding-bottom:8px;border-bottom:1px solid var(--line);font-weight:500}
-@media (max-width:900px){.cond{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.cond{grid-template-columns:1fr}}
+    /* Services */
+    .services { background: var(--paper); border-block: 1px solid var(--line); }
+    .svc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .svc {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      padding: 24px 22px 26px;
+      background: var(--chalk);
+      border: 1.5px solid var(--line);
+      border-radius: 8px;
+      display: grid;
+      gap: 12px;
+      align-content: start;
+      min-width: 0;
+      transition: border-color .25s ease, transform .25s ease;
+    }
+    .svc::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background-image: var(--svc-bg);
+      background-size: cover;
+      background-position: center;
+      opacity: .22;
+      transform: scale(1);
+      transition: transform .45s cubic-bezier(.22, 1, .36, 1), opacity .35s ease;
+      will-change: transform;
+    }
+    .svc::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--chalk) 78%, transparent) 0%,
+        color-mix(in srgb, var(--chalk) 92%, transparent) 100%
+      );
+      transition: opacity .35s ease;
+    }
+    .svc:hover,
+    .svc:focus-within {
+      border-color: var(--signal);
+      transform: translateY(-2px);
+    }
+    .svc:hover::before,
+    .svc:focus-within::before {
+      transform: scale(1.1);
+      opacity: .34;
+    }
+    .svc-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .svc-icon {
+      width: 40px;
+      height: 40px;
+      flex: none;
+      display: grid;
+      place-items: center;
+      border-radius: 6px;
+      background: var(--slate-soft);
+      border: 1px solid var(--line);
+      color: var(--ink);
+    }
+    .svc-icon svg {
+      width: 26px;
+      height: 26px;
+      display: block;
+    }
+    .svc p { color: var(--ink-2); font-size: .96rem; }
 
-/* first visit */
-.visit{background:var(--teal-soft)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
-.step{background:var(--paper);border-radius:6px;padding:28px;display:grid;gap:10px;align-content:start}
-.step .n{font-family:var(--display);font-weight:800;font-size:3.2rem;line-height:1;color:var(--teal)}
-.step p{color:var(--ink-2)}
-@media (max-width:860px){.steps{grid-template-columns:1fr}}
+    /* Price List */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .price-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 24px;
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+    .price-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+    .price-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--line);
+      font-size: .95rem;
+    }
+    .price-list li small {
+      display: block;
+      color: var(--ink-2);
+      font-size: .8rem;
+      margin-top: 2px;
+    }
+    .price-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .price-tag {
+      font-family: var(--mono);
+      font-size: .85rem;
+      color: var(--slate);
+      white-space: nowrap;
+      font-weight: 500;
+    }
+    .price-note {
+      margin-top: 18px;
+      font-family: var(--mono);
+      font-size: .8rem;
+      color: var(--ink-2);
+    }
 
-/* yoga strip */
-.yoga .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.yoga-tbl{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.yoga-tbl th,.yoga-tbl td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
-.yoga-tbl th{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);font-weight:500}
-.yoga-tbl tr:last-child td{border-bottom:0}
-.yoga-tbl td:first-child{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.25rem;white-space:nowrap}
-.tbl-wrap{overflow-x:auto}
-@media (max-width:860px){.yoga .wrap{grid-template-columns:1fr}}
+    /* Gallery */
+    .centre-sec { background: var(--paper); border-block: 1px solid var(--line); }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: clamp(150px, 19vw, 220px);
+      gap: 12px;
+    }
+    .gal {
+      position: relative;
+      margin: 0;
+      border: 0;
+      padding: 0;
+      border-radius: 6px;
+      overflow: hidden;
+      cursor: zoom-in;
+      background: var(--line);
+      grid-row: span 2;
+      font: inherit;
+    }
+    .gal.w2 { grid-column: span 2; }
+    .gal img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .35s;
+    }
+    .gal:hover img { transform: scale(1.03); }
+    .gal span {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 32px 12px 10px;
+      background: linear-gradient(transparent, rgba(16, 20, 26, .82));
+      color: #F4F5F7;
+      font: 500 .78rem/1.25 var(--mono);
+      text-align: left;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+    @media (max-width: 700px) {
+      .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 150px; }
+    }
+    dialog#lb {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      max-width: min(96vw, 1100px);
+      max-height: 92vh;
+      overflow: visible;
+    }
+    dialog#lb::backdrop { background: rgba(10, 13, 18, .86); }
+    dialog#lb img {
+      display: block;
+      max-width: 100%;
+      max-height: 88vh;
+      margin: 0 auto;
+      border-radius: 6px;
+    }
+    dialog#lb button {
+      position: absolute;
+      top: -44px;
+      right: 0;
+      background: var(--signal);
+      color: #161A20;
+      border: 0;
+      border-radius: 4px;
+      padding: 8px 14px;
+      font: 600 .9rem var(--body);
+      cursor: pointer;
+    }
 
-.hero-logo{margin:0 0 56px;background:#fff;border-radius:6px;padding:clamp(24px,4vw,48px);display:grid;place-items:center;box-shadow:0 10px 30px rgba(20,30,70,.25)}
-.hero-logo img{display:block;width:100%;max-width:420px;height:auto}
-@media (max-width:860px){.hero-logo{margin-bottom:40px}.hero-logo img{max-width:300px}}
-.hero-photo{margin:0 0 56px;border-radius:6px;overflow:hidden;border:1px solid #6F8BD0}
-.hero-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 45%}
-@media (max-width:860px){.hero-photo{margin-bottom:40px}.hero-photo img{aspect-ratio:4/3}}
+    /* Patient Stories / Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .review-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 24px;
+      display: grid;
+      gap: 12px;
+      align-content: start;
+    }
+    .review-stars {
+      font-family: var(--mono);
+      font-size: .85rem;
+      color: var(--slate);
+      letter-spacing: .08em;
+    }
+    .review-quote { color: var(--ink-2); font-size: .98rem; }
+    .review-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+      font-size: .88rem;
+    }
+    .review-author { font-weight: 600; color: var(--ink); }
+    .review-tag { font-family: var(--mono); font-size: .75rem; color: var(--ink-2); }
 
-/* gallery */
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,19vw,230px);gap:12px}
-.gal{position:relative;margin:0;border:0;padding:0;border-radius:6px;overflow:hidden;cursor:zoom-in;background:var(--line);grid-row:span 2;font:inherit}
-.gal.w2{grid-column:span 2}
-.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.gal:hover img{transform:scale(1.04)}
-.gal span{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 10px;background:linear-gradient(transparent,rgba(8,17,24,.8));color:#fff;font:500 .78rem/1.25 var(--mono);text-align:left;letter-spacing:.05em;text-transform:uppercase}
-@media (max-width:700px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:150px}}
-dialog#lb{border:0;padding:0;background:transparent;max-width:min(96vw,1100px);max-height:92vh;overflow:visible}
-dialog#lb::backdrop{background:rgba(5,10,15,.85)}
-dialog#lb img{display:block;max-width:100%;max-height:88vh;margin:0 auto;border-radius:6px}
-dialog#lb button{position:absolute;top:-44px;right:0;background:var(--signal);color:#1B2240;border:0;border-radius:4px;padding:8px 14px;font:600 .9rem var(--body);cursor:pointer}
-.yoga-strip{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1.2fr .8fr;gap:12px}
-.yoga-strip img{width:100%;height:clamp(190px,26vw,300px);object-fit:cover;border-radius:6px;display:block}
-@media (max-width:700px){.yoga-strip{grid-template-columns:1fr 1fr}.yoga-strip img:last-child{grid-column:span 2;height:200px}}
+    /* Quick Enquiry / Contact */
+    .contact { background: var(--band); color: var(--band-fg); }
+    .contact .eyebrow { color: var(--band-accent); }
+    .contact .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: start; }
+    .info { display: grid; gap: 20px; align-content: start; }
+    .info .lede { color: var(--band-mute); }
+    .info dl { margin: 0; display: grid; gap: 14px; }
+    .info dt {
+      font-family: var(--mono);
+      font-size: .72rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--band-mute);
+    }
+    .info dd { margin: 4px 0 0; font-size: 1.05rem; font-weight: 500; }
 
-/* faq */
-.faq{max-width:820px}
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:600;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-family:var(--mono);color:var(--teal);font-size:1.2rem;line-height:1}
-details[open] summary::after{content:"–"}
-details p{color:var(--ink-2);margin-top:10px;max-width:68ch}
+    form.enquiry-form {
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(255, 255, 255, .14);
+      border-radius: 6px;
+      padding: 28px;
+      display: grid;
+      gap: 16px;
+      min-width: 0;
+    }
+    label {
+      display: grid;
+      gap: 6px;
+      font-size: .9rem;
+      font-weight: 500;
+      color: var(--band-mute);
+    }
+    input, select {
+      font: inherit;
+      font-size: 1rem;
+      color: var(--band-fg);
+      background: rgba(15, 18, 23, .65);
+      border: 1px solid rgba(255, 255, 255, .2);
+      border-radius: 4px;
+      padding: 12px 14px;
+      width: 100%;
+      min-width: 0;
+    }
+    input:focus, select:focus { outline: 2px solid var(--signal); outline-offset: 1px; }
+    .err { color: #E5988E; font-size: .85rem; min-height: 1.2em; }
+    .done {
+      background: rgba(255, 255, 255, .06);
+      border: 1px solid var(--band-accent);
+      border-radius: 6px;
+      padding: 18px;
+      display: grid;
+      gap: 12px;
+    }
+    .done pre {
+      white-space: pre-wrap;
+      font-family: var(--mono);
+      font-size: .82rem;
+      margin: 0;
+      color: var(--band-fg);
+    }
+    .done-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .done-actions .btn { flex: 1 1 150px; }
+    .btn-wa { background: #3BA568; color: #0B1D12; }
+    @media (max-width: 860px) { .contact .wrap { grid-template-columns: 1fr; } }
 
-/* contact */
-.contact{background:var(--band);color:var(--band-fg)}
-.contact .eyebrow{color:var(--band-accent)}
-.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
-.info{display:grid;gap:22px;align-content:start}
-.info .lede{color:var(--band-mute)}
-.info dl{margin:0;display:grid;gap:16px}
-.info dt{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--band-mute)}
-.info dd{margin:4px 0 0;font-size:1.1rem;font-weight:500}
-.ph{border-bottom:1px dashed var(--signal)}
-form{background:#3A57A3;border:1px solid #6F8BD0;border-radius:6px;padding:28px;display:grid;gap:16px;min-width:0}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label{display:grid;gap:6px;font-size:.88rem;font-weight:500;color:var(--band-mute)}
-input,select,textarea{font:inherit;font-size:1rem;color:var(--band-fg);background:#2F4A91;border:1px solid #7F9AD8;border-radius:4px;padding:12px 14px;width:100%;min-width:0}
-textarea{min-height:96px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--signal);outline-offset:1px}
-.err{color:#FF9B8A;font-size:.85rem;min-height:1.2em}
-.done{background:#2F4A91;border:1px solid var(--band-accent);border-radius:6px;padding:18px;display:grid;gap:12px}
-.done pre{white-space:pre-wrap;font-family:var(--mono);font-size:.8rem;margin:0;color:var(--band-fg)}
-@media (max-width:860px){.contact .wrap{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+    .wa-float {
+      position: fixed;
+      right: calc(18px + env(safe-area-inset-right, 0px));
+      bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+      z-index: 40;
+      background: #3BA568;
+      color: #0B1D12;
+      font: 600 .95rem/1 var(--body);
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, .28);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float svg { width: 20px; height: 20px; }
 
-.actions{display:grid;gap:14px;align-content:start}
-.actions .btn{justify-content:center;padding:18px 22px;font-size:1.1rem}
-.note-sm{color:var(--band-mute);font-size:.95rem;word-break:break-all}
-.mission{padding-block:clamp(56px,8vw,96px)}
-
-/* service art */
-.svc-art{margin:-28px -24px 6px;border-bottom:1px solid var(--line);overflow:hidden}
-.svc-art svg{display:block;width:100%;height:auto}
-.svc-art .bg{fill:var(--teal-soft)}
-.svc-art .gd{stroke:var(--line);stroke-width:3;stroke-linecap:round}
-.svc-art .sk,.svc-art .sk2{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
-.svc-art .sk{stroke:var(--teal)}.svc-art .sk2{stroke:var(--ink)}
-.svc-art .w{stroke-width:14}.svc-art .n{stroke-width:7}
-.svc-art .hd{fill:var(--teal)}.svc-art .hd2{fill:var(--ink)}
-.svc-art .hr{fill:var(--paper)}
-.svc-art .bar{stroke:var(--ink-2);stroke-width:6;stroke-linecap:round}
-.svc-art .pl,.svc-art .pl2{fill:var(--ink)}
-.svc-art .tb{fill:var(--ink-2)}
-.svc-art .sg{fill:var(--signal)}
-.svc-art .sg2{stroke:var(--signal);stroke-width:6;stroke-linecap:round;fill:none}
-.svc-art .bn{fill:var(--paper);stroke:var(--teal);stroke-width:3}
-.svc-art .bl{fill:var(--paper);stroke:var(--ink);stroke-width:4}
-.svc-art .sh{fill:var(--teal)}
-.svc-art .ck{fill:none;stroke:var(--paper);stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
-.svc-art .bone line{stroke:var(--paper);stroke-width:10}.svc-art .bone circle{fill:var(--paper)}
-.svc-art .mt{fill:var(--signal)}
-.done-actions{display:flex;flex-wrap:wrap;gap:10px}
-.done-actions .btn{justify-content:center;flex:1 1 150px}
-.btn-wa{background:#25D366;color:#06301A}
-.wa-float{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;background:#25D366;color:#06301A;font:600 .95rem/1 var(--body);text-decoration:none;padding:14px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);display:flex;align-items:center;gap:8px}
-.wa-float svg{width:20px;height:20px}
-footer{background:var(--band);color:var(--band-mute);border-top:1px solid #6580C8;font-size:.88rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:24px}
-</style>
+    footer {
+      background: var(--band);
+      color: var(--band-mute);
+      border-top: 1px solid rgba(255, 255, 255, .1);
+      font-size: .88rem;
+    }
+    footer .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      padding-block: 24px;
+    }
+  </style>
+</head>
+<body>
 
 <header class="top">
   <div class="wrap">
@@ -259,42 +622,43 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     <nav class="links" id="nav">
       <a href="#about">About</a>
       <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
       <a href="#centre">Our space</a>
-      <a href="#contact">Contact</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Quick Enquiry</a>
       <a class="btn btn-signal" href="https://wa.me/918506907160?text=Hi%20Spy%20Performance%2C%20I%27d%20like%20to%20book%20an%20assessment." target="_blank" rel="noopener">Book an assessment</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
- <section class="hero">
-  <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
-    <source src="vid/hero-bg.mp4" type="video/mp4">
-  </video>
-  <div class="lanes"></div>
-  <div class="wrap">
-    <div>
-      <p class="eyebrow" style="color:var(--band-accent)">Performance centre &amp; physiotherapy clinic</p>
-      <h1 style="margin-top:16px">Train strong.<br>Recover <em>right.</em><br>Move for life.</h1>
-      <p class="lede">Strength &amp; conditioning for athletes, physiotherapy and sports rehab, sports massage, post-surgery recovery and yoga, all under one roof. Every programme starts with an assessment and is built around your body and your goal.</p>
-      <div class="ctas">
-        <a class="btn btn-signal" href="https://wa.me/918506907160?text=Hi%20Spy%20Performance%2C%20I%27d%20like%20to%20book%20an%20assessment." target="_blank" rel="noopener">Book an assessment →</a>
-        <a class="btn btn-ghost" href="tel:+918506907160">Call +91 85069 07160</a>
+  <section class="hero">
+    <video id="heroVideo" class="hero-bg-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="vid/hero-bg.mp4" type="video/mp4">
+    </video>
+    <div class="lanes"></div>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" style="color:var(--band-accent)">Performance centre &amp; physiotherapy clinic</p>
+        <h1 style="margin-top:16px">Train strong.<br>Recover <em>right.</em><br>Move for life.</h1>
+        <p class="lede">Strength &amp; conditioning, physiotherapy, yoga, sports rehab, return to sport, injury prevention, sports massage, cupping &amp; dry needling, geriatric strengthening, neuro physiotherapy, post-op care and home care—tailored to every individual.</p>
+        <div class="ctas">
+          <a class="btn btn-signal" href="#contact">Quick enquiry →</a>
+          <a class="btn btn-ghost" href="tel:+918506907160">Call +91 85069 07160</a>
+        </div>
       </div>
+      <figure class="hero-logo">
+        <img src="img/logo.png" alt="Spy Performance logo" width="700" height="571">
+      </figure>
     </div>
-    <figure class="hero-logo"><img src="img/logo.png" alt="Spy Performance logo" width="700" height="571"></figure>
-  </div>
-  <div class="ticker"><div class="wrap">
-    <span>Strength &amp; Conditioning</span><i>/</i><span>Sports Rehab</span><i>/</i><span>Post-Op Care</span><i>/</i><span>Injury Prevention</span><i>/</i><span>Geriatric Strength</span><i>/</i><span>Yoga</span>
-  </div></div>
-</section>
+  </section>
 
   <section class="mission" id="about">
     <div class="wrap">
       <div class="sec-head" style="margin:0">
         <p class="eyebrow">About us</p>
         <h2>Strong, pain-free movement for every age.</h2>
-        <p class="lede">Spy Performance is a strength, physiotherapy and yoga centre for athletes, active adults and seniors. Every programme starts with a one-on-one assessment and is built around your body and your goal.</p>
+        <p class="lede">Spy Performance brings together strength &amp; conditioning, clinical physiotherapy and yoga under one roof. Every programme starts with a one-on-one assessment and adapts to your recovery and performance goals.</p>
       </div>
     </div>
   </section>
@@ -304,59 +668,259 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
       <div class="sec-head">
         <p class="eyebrow">Services</p>
         <h2>What we do</h2>
-        <p class="lede">Physiotherapists and coaches work from the same plan, so your rehab flows straight into training.</p>
+        <p class="lede">Core services designed to move you from assessment and recovery to lasting strength. Standard session timing is 45 minutes unless noted otherwise.</p>
       </div>
       <div class="svc-grid">
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><line class="bar" x1="50" y1="52" x2="270" y2="52"/><rect class="pl" x="62" y="28" width="12" height="48" rx="3"/><rect class="pl" x="76" y="36" width="10" height="32" rx="3"/><rect class="pl" x="246" y="28" width="12" height="48" rx="3"/><rect class="pl" x="234" y="36" width="10" height="32" rx="3"/><circle class="hd" cx="160" cy="78" r="12"/><path class="sk" d="M160 94 L160 128"/><path class="sk" d="M160 102 L134 76 L128 54"/><path class="sk" d="M160 102 L186 76 L192 54"/><path class="sk" d="M160 128 L142 152"/><path class="sk" d="M160 128 L178 152"/></svg></div>
-          <h3>Strength &amp; Conditioning</h3>
-          <p>Periodised programmes for athletes and fitness clients: strength, power, speed, endurance and movement quality.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><rect class="tb" x="40" y="112" width="240" height="14" rx="5"/><line class="bar" x1="66" y1="126" x2="66" y2="152"/><line class="bar" x1="254" y1="126" x2="254" y2="152"/><circle class="hd" cx="70" cy="96" r="12"/><path class="sk w" d="M86 104 L176 104"/><path class="sk n" d="M176 104 L212 80 L248 104"/><circle class="hd2" cx="236" cy="42" r="12"/><path class="sk2 w" d="M236 58 L236 112"/><path class="sk2" d="M236 70 L214 82"/></svg></div>
-          <h3>Physiotherapy &amp; Sports Rehab</h3>
-          <p>Assessment, diagnosis and hands-on treatment for sports injuries, paired with exercise rehab that rebuilds capacity.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><rect class="tb" x="40" y="112" width="240" height="14" rx="5"/><line class="bar" x1="66" y1="126" x2="66" y2="152"/><line class="bar" x1="254" y1="126" x2="254" y2="152"/><circle class="hd" cx="70" cy="96" r="12"/><path class="sk w" d="M86 104 L176 104"/><path class="sk n" d="M176 104 L252 104"/><circle class="hd2" cx="150" cy="38" r="12"/><path class="sk2 w" d="M150 54 L150 112"/><path class="sk2" d="M150 68 L128 98"/><path class="sk2" d="M150 68 L172 98"/><circle class="sg" cx="108" cy="82" r="4"/><circle class="sg" cx="196" cy="84" r="4"/><circle class="sg" cx="214" cy="68" r="3"/></svg></div>
-          <h3>Sports Massage</h3>
-          <p>Deep-tissue and sports massage to ease tight muscles, speed up recovery after training or competition, and keep you moving freely.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><circle class="hd" cx="160" cy="44" r="12"/><path class="sk" d="M160 60 L160 104"/><path class="sk" d="M160 104 L146 152"/><path class="sk" d="M160 104 L168 152"/><rect class="bn" x="152" y="124" width="16" height="14" rx="4"/><path class="sk" d="M160 72 L134 86"/><path class="sk" d="M160 72 L186 86"/><path class="sk2 n" d="M128 64 L116 152"/><path class="sk2 n" d="M192 64 L204 152"/></svg></div>
-          <h3>Post-Operative Care</h3>
-          <p>Structured recovery after joint replacement and ligament surgery, guided by your surgeon's protocol.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><line class="sg2" x1="46" y1="72" x2="96" y2="72"/><line class="sg2" x1="36" y1="92" x2="92" y2="92"/><line class="sg2" x1="52" y1="112" x2="98" y2="112"/><circle class="hd" cx="156" cy="50" r="12"/><path class="sk" d="M158 66 L176 108"/><path class="sk" d="M176 108 L204 120 L200 150"/><path class="sk" d="M176 108 L150 126 L122 114"/><path class="sk" d="M160 76 L184 90 L200 76"/><path class="sk" d="M160 76 L134 90 L120 72"/><circle class="bl" cx="246" cy="142" r="10"/></svg></div>
-          <h3>Return to Sport</h3>
-          <p>Criteria-based testing and on-field drills that take you from "pain-free" to fully match-ready.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><line class="bar" x1="50" y1="92" x2="270" y2="92"/><line class="bar" x1="62" y1="92" x2="62" y2="152"/><line class="bar" x1="258" y1="92" x2="258" y2="152"/><circle class="hd" cx="160" cy="46" r="12"/><path class="sk" d="M160 62 L160 108"/><path class="sk" d="M160 74 L140 92"/><path class="sk" d="M160 74 L182 92"/><path class="sk" d="M160 108 L144 152"/><path class="sk" d="M160 108 L186 148"/></svg></div>
-          <h3>Stroke Rehabilitation</h3>
-          <p>Neuro-physiotherapy to restore movement, balance, walking and daily independence after a stroke.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><path class="sh" d="M160 26 L212 46 V92 C212 122 190 140 160 154 C130 140 108 122 108 92 V46 Z"/><path class="ck" d="M136 92 L155 111 L186 72"/><circle class="sg" cx="62" cy="64" r="5"/><circle class="sg" cx="262" cy="110" r="5"/><circle class="sg" cx="252" cy="52" r="3"/></svg></div>
-          <h3>Injury Prevention</h3>
-          <p>Movement screening and targeted strength work to cut your risk of ankle, knee, hamstring and shoulder injuries.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><circle class="hd" cx="150" cy="48" r="12"/><path class="hr" d="M138 46 a12 12 0 0 1 24 0 a12 8 0 0 0 -24 0z"/><path class="sk" d="M150 64 L150 108"/><path class="sk" d="M150 108 L138 152"/><path class="sk" d="M150 108 L164 152"/><path class="sk" d="M150 76 L180 92 L180 66"/><path class="sk" d="M150 76 L130 100"/><line class="bar" x1="168" y1="62" x2="192" y2="62"/><circle class="pl2" cx="168" cy="62" r="6"/><circle class="pl2" cx="192" cy="62" r="6"/><line class="bar" x1="120" y1="104" x2="140" y2="104"/><circle class="pl2" cx="120" cy="104" r="6"/><circle class="pl2" cx="140" cy="104" r="6"/><g class="bone"><line x1="226" y1="118" x2="274" y2="118"/><circle cx="224" cy="113" r="7"/><circle cx="224" cy="123" r="7"/><circle cx="276" cy="113" r="7"/><circle cx="276" cy="123" r="7"/></g></svg></div>
-          <h3>Geriatric Strength</h3>
-          <p>Supervised, low-risk strength training for older adults with osteoporosis, arthritis, knee pain or back pain.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-art"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false"><rect class="bg" width="320" height="180"/><line class="gd" x1="24" y1="152" x2="296" y2="152"/><rect class="mt" x="96" y="148" width="128" height="8" rx="4"/><circle class="hd" cx="160" cy="52" r="12"/><path class="sk" d="M160 68 L160 110"/><path class="sk" d="M160 110 L160 148"/><path class="sk" d="M160 112 L194 124 L162 134"/><path class="sk" d="M160 78 L142 56 L160 32"/><path class="sk" d="M160 78 L178 56 L160 32"/></svg></div>
-          <h3>Yoga for All Ages</h3>
-          <p>Mobility, breathwork and mindful strength, with sessions adapted for kids, adults, athletes and seniors.</p>
-        </div>
+        <article class="svc" style="--svc-bg:url('img/svc-strength.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="7" r="2"/>
+                <path d="M12 9v5M8 10l4-1 4 1M8 10V5M16 10V5M5 5h14M10 19l2-5 2 5"/>
+              </svg>
+            </span>
+            <h3>Strength and Conditioning</h3>
+          </div>
+          <p>Structured strength, power, speed and movement programmes built around your goals and training load.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-physio.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="7" cy="6" r="2"/>
+                <path d="M7 8v5l3 3M7 13l-2 6M7 10h4"/>
+                <circle cx="16.5" cy="9.5" r="1.8"/>
+                <path d="M14.5 13h4.5M14 16l2.5-3 2.5 5M14.5 13l-3.5-3"/>
+              </svg>
+            </span>
+            <h3>Physiotherapy</h3>
+          </div>
+          <p>One-on-one assessment, manual therapy and targeted rehabilitation to relieve pain and restore function.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-yoga.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5" r="2"/>
+                <path d="M12 7v7M12 9L9 6M12 9l3-3M12 14v7M12 14l4 1-3 3"/>
+              </svg>
+            </span>
+            <h3>Yoga</h3>
+          </div>
+          <p>Guided mobility, breathwork and mindful strength—available in 1:1 monthly and group sessions.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-sports-rehab.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10" cy="6" r="2"/>
+                <path d="M10 8v6l-3 5M10 14l4 2 2 3M10 10l4 2M14 12l4-2"/>
+                <circle cx="18.5" cy="9.5" r="1.5"/>
+              </svg>
+            </span>
+            <h3>Sports Rehab</h3>
+          </div>
+          <p>Hands-on treatment and progressive loading to recover safely from acute and overuse sports injuries.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-return-to-sport.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="14" cy="5" r="2"/>
+                <path d="M13 7l-2 6M12 9l-4 1M12 9l4 2-1 2M11 13l-4 2-1 4M11 13l4 3 1 4"/>
+              </svg>
+            </span>
+            <h3>Return to Sport</h3>
+          </div>
+          <p>Progressive conditioning, agility and readiness work to help you return to training and competition with confidence.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-injury-prevention.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10" cy="6" r="2"/>
+                <path d="M10 8v6M10 10L7 12M10 10l3 2M10 14l-3 5M10 14l3 5"/>
+                <path d="M17.5 6.5l3 1.2v3c0 2-1.3 3.4-3 4.3-1.7-.9-3-2.3-3-4.3v-3l3-1.2z"/>
+              </svg>
+            </span>
+            <h3>Injury Prevention</h3>
+          </div>
+          <p>Movement screening and targeted strength work to reduce risk across high-demand joints and muscle groups.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-sports-massage.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="5.5" r="2"/>
+                <path d="M16 7.5v5l-2 6M16 10l-4 2"/>
+                <circle cx="6.5" cy="14" r="1.8"/>
+                <path d="M8.5 14h6l3 2M5 18h14"/>
+              </svg>
+            </span>
+            <h3>Sports Massage</h3>
+          </div>
+          <p>Focused soft-tissue and sports massage to ease muscle tension and support recovery between sessions.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-cupping-needling.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="13" r="1.8"/>
+                <path d="M8 13h10M11 13l-1-3M14 13v-3"/>
+                <path d="M9.5 10c0-1.4 1.1-2.5 2.5-2.5s2.5 1.1 2.5 2.5"/>
+                <path d="M16.5 6.5l1.5 5M4 17h16"/>
+              </svg>
+            </span>
+            <h3>Cupping &amp; Needling</h3>
+          </div>
+          <p>Targeted myofascial release using cupping and dry needling to support recovery and mobility.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-geriatric.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10" cy="5.5" r="2"/>
+                <path d="M10 7.5l-1 6M9.5 9.5l3.5 2M9.5 9.5L7 12M9 13.5l-2 5.5M9 13.5l2.5 5.5M14.5 11.5v7.5M14.5 11.5a1.5 1.5 0 0 1 2 1"/>
+              </svg>
+            </span>
+            <h3>Geriatric Strengthening</h3>
+          </div>
+          <p>Supervised strength, balance and mobility training tailored for older adults to support daily independence.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-neuro.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="7" r="2"/>
+                <path d="M12 9v5M12 10.5l-5 1M12 10.5l5-1M12 14l-3 5M12 14l3 5"/>
+                <path d="M4 14h2M18 14h2M12 2.5v1.5"/>
+              </svg>
+            </span>
+            <h3>Neuro Physiotherapy</h3>
+          </div>
+          <p>Neurological rehabilitation focused on motor control, balance, coordination and functional movement.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-post-op.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="6" r="2"/>
+                <path d="M9 8v6M9 10l4 2M9 10l-3 2M9 14l-2 5M9 14l2.5 5M15.5 12v7M13.5 12h4"/>
+              </svg>
+            </span>
+            <h3>Post-Op Care</h3>
+          </div>
+          <p>Step-by-step post-surgical rehabilitation following orthopaedic and joint procedures.</p>
+        </article>
+
+        <article class="svc" style="--svc-bg:url('img/svc-home-care.jpg')">
+          <div class="svc-head">
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 11l8-6 8 6v8H4v-8z"/>
+                <circle cx="12" cy="11.5" r="1.4"/>
+                <path d="M12 13v3M10.5 14l1.5-.5 1.5.5M10.5 19l1.5-3 1.5 3"/>
+              </svg>
+            </span>
+            <h3>Home Care</h3>
+          </div>
+          <p>At-home physiotherapy and guided exercise support for clients who need care in their own space.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="centre">
+  <section id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Price list</p>
+        <h2>Transparent session rates</h2>
+        <p class="lede">Standard session timing is 45 minutes unless specified below. Ice bath is no longer offered.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>S&amp;C, Physio &amp; Rehab</h3>
+          <ul class="price-list">
+            <li>
+              <div><span>Consultation</span><small>45 mins</small></div>
+              <span class="price-tag">₹499</span>
+            </li>
+            <li>
+              <div><span>Per Session</span><small>1 hour</small></div>
+              <span class="price-tag">₹799</span>
+            </li>
+            <li>
+              <div><span>1 Month Pack</span><small>12 sessions</small></div>
+              <span class="price-tag">₹7,999</span>
+            </li>
+            <li>
+              <div><span>3 Months Pack</span><small>36 sessions</small></div>
+              <span class="price-tag">₹21,999</span>
+            </li>
+            <li>
+              <div><span>6 Months Pack</span><small>75 sessions</small></div>
+              <span class="price-tag">₹41,999</span>
+            </li>
+            <li>
+              <div><span>Platinum Membership</span><small>1 year · unlimited sessions</small></div>
+              <span class="price-tag">₹76,999</span>
+            </li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <h3>Yoga</h3>
+          <ul class="price-list">
+            <li>
+              <div><span>1:1 Yoga (Monthly)</span><small>Updated client rate</small></div>
+              <span class="price-tag">₹7,000 / mo</span>
+            </li>
+            <li>
+              <div><span>Group Sessions</span><small>4 sessions / week</small></div>
+              <span class="price-tag">₹2,000</span>
+            </li>
+            <li>
+              <div><span>1:1 Yoga Per Session</span><small>Per session</small></div>
+              <span class="price-tag">₹699</span>
+            </li>
+            <li>
+              <div><span>Weekend Group Class</span><small>Per session</small></div>
+              <span class="price-tag">₹499</span>
+            </li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <h3>Recovery &amp; Assessment</h3>
+          <ul class="price-list">
+            <li>
+              <div><span>Sports Massage</span><small>Updated client rate</small></div>
+              <span class="price-tag">₹1,200</span>
+            </li>
+            <li>
+              <div><span>Cupping &amp; Needling</span><small>Per session · updated rate</small></div>
+              <span class="price-tag">₹1,200</span>
+            </li>
+            <li>
+              <div><span>Athlete Testing &amp; Monitoring</span><small>Sports science assessment</small></div>
+              <span class="price-tag">₹2,999</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="price-note">Note: Sports Massage and Cupping &amp; Needling reflect the ₹1,200 updates sent in chat (replacing the ₹999 values on the price sheet image).</p>
+    </div>
+  </section>
+
+  <section class="centre-sec" id="centre">
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Our space</p>
@@ -364,65 +928,228 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
         <p class="lede">Strength training, rehab and yoga, all in one space. Tap a photo to enlarge it.</p>
       </div>
       <div class="gallery">
-        <button type="button" class="gal w2" data-full="img/gym-wide.jpg"><img src="img/gym-wide.jpg" alt="Wide view of the Spy Performance training floor with a power rack, bench, dumbbell rack and stability balls" width="1400" height="1050" loading="lazy"><span>Training floor</span></button>
-        <button type="button" class="gal" data-full="img/rack.jpg"><img src="img/rack.jpg" alt="Red power rack with pull-up bars on rubber flooring" width="1050" height="1400" loading="lazy"><span>Power rack</span></button>
-        <button type="button" class="gal" data-full="img/weights.jpg"><img src="img/weights.jpg" alt="Dumbbell rack, barbell, resistance bands and agility ladder" width="1050" height="1400" loading="lazy"><span>Weights &amp; bands</span></button>
-        <button type="button" class="gal" data-full="img/gym-night.jpg"><img src="img/gym-night.jpg" alt="The training floor lit with fairy lights in the evening" width="1050" height="1400" loading="lazy"><span>Evening sessions</span></button>
-        <button type="button" class="gal" data-full="img/consult.jpg"><img src="img/consult.jpg" alt="Assessment room with desk, knee joint model and treatment chairs" width="1050" height="1400" loading="lazy"><span>Assessment room</span></button>
-        <button type="button" class="gal w2" data-full="img/balls.jpg"><img src="img/balls.jpg" alt="Medicine balls and a stability ball by the window" width="1400" height="1050" loading="lazy"><span>Medicine &amp; stability balls</span></button>
-        <button type="button" class="gal w2" data-full="img/yoga-1.jpg"><img src="img/yoga-1.jpg" alt="Two students practising yoga on mats with blocks in the studio" width="1400" height="1050" loading="lazy"><span>Yoga classes</span></button>
-        <button type="button" class="gal w2" data-full="img/yoga-2.jpg"><img src="img/yoga-2.jpg" alt="Two students in wheel pose on yoga mats" width="1400" height="1050" loading="lazy"><span>Yoga for all ages</span></button>
+        <button type="button" class="gal w2" data-full="img/gym-wide.jpg"><img src="img/gym-wide.jpg" alt="Wide view of the Spy Performance training floor" width="1400" height="1050" loading="lazy"><span>Training floor</span></button>
+        <button type="button" class="gal" data-full="img/rack.jpg"><img src="img/rack.jpg" alt="Power rack on rubber flooring" width="1050" height="1400" loading="lazy"><span>Power rack</span></button>
+        <button type="button" class="gal" data-full="img/weights.jpg"><img src="img/weights.jpg" alt="Weights, bands and agility equipment" width="1050" height="1400" loading="lazy"><span>Weights &amp; bands</span></button>
+        <button type="button" class="gal" data-full="img/gym-night.jpg"><img src="img/gym-night.jpg" alt="Evening training sessions" width="1050" height="1400" loading="lazy"><span>Evening sessions</span></button>
+        <button type="button" class="gal" data-full="img/consult.jpg"><img src="img/consult.jpg" alt="Assessment room" width="1050" height="1400" loading="lazy"><span>Assessment room</span></button>
+        <button type="button" class="gal w2" data-full="img/balls.jpg"><img src="img/balls.jpg" alt="Medicine and stability balls" width="1400" height="1050" loading="lazy"><span>Medicine &amp; stability balls</span></button>
+        <button type="button" class="gal w2" data-full="img/yoga-1.jpg"><img src="img/yoga-1.jpg" alt="Yoga studio practice" width="1400" height="1050" loading="lazy"><span>Yoga classes</span></button>
+        <button type="button" class="gal w2" data-full="img/yoga-2.jpg"><img src="img/yoga-2.jpg" alt="Yoga for all ages" width="1400" height="1050" loading="lazy"><span>Yoga for all ages</span></button>
       </div>
     </div>
   </section>
 
-  <dialog id="lb" aria-label="Photo viewer"><button type="button" id="lbClose">Close</button><img id="lbImg" alt=""></dialog>
+  <dialog id="lb" aria-label="Photo viewer">
+    <button type="button" id="lbClose">Close</button>
+    <img id="lbImg" alt="">
+  </dialog>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Patient stories</p>
+        <h2>From our reviews</h2>
+        <p class="lede">Replace these sample entries with your client's actual patient reviews (and share the 3rd reference image if you want a specific layout style).</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-quote">“Clear diagnosis from day one and a structured rehab plan that got me back to training without pain.”</p>
+          <div class="review-meta">
+            <span class="review-author">Patient Review #1</span>
+            <span class="review-tag">Sports Rehab</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-quote">“Patient, attentive guidance through post-surgery recovery—every milestone felt safe and measurable.”</p>
+          <div class="review-meta">
+            <span class="review-author">Patient Review #2</span>
+            <span class="review-tag">Post-Op Care</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-quote">“Great balance of strength work and mobility sessions that fit comfortably around my schedule.”</p>
+          <div class="review-meta">
+            <span class="review-author">Patient Review #3</span>
+            <span class="review-tag">Strength &amp; Yoga</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
   <section class="contact" id="contact">
     <div class="wrap">
       <div class="info">
-        <p class="eyebrow">Book an assessment</p>
+        <p class="eyebrow">Quick enquiry</p>
         <h2>Let's get you moving.</h2>
-        <p class="lede">Message or call us to book your first assessment.</p>
+        <p class="lede">Share your name, contact number and the service you are looking for—we'll get back to you.</p>
         <dl>
-          <div><dt>Address</dt><dd><span class="ph">No. 419, 7th Cross, 2nd Floor, Domlur Layout, Bengaluru – 560071 (opposite Sri Krishna Cafe)</span></dd></div>
-          <div><dt>Hours</dt><dd><span class="ph">Mon–Sat · 6:00 AM – 9:00 PM</span></dd></div>
+          <div>
+            <dt>Address</dt>
+            <dd>No. 419, 7th Cross, 2nd Floor</dd>
+          </div>
+          <div>
+            <dt>Phone / WhatsApp</dt>
+            <dd><a href="tel:+918506907160">+91 85069 07160</a></dd>
+          </div>
         </dl>
       </div>
-      <div class="actions">
-        <a class="btn btn-wa" href="https://wa.me/918506907160?text=Hi%20Spy%20Performance%2C%20I%27d%20like%20to%20book%20an%20assessment." target="_blank" rel="noopener">Book on WhatsApp</a>
-        <a class="btn btn-signal" href="tel:+918506907160">Call +91 85069 07160</a>
-        <a class="btn btn-ghost" href="tel:+917286906307">Call +91 72869 06307</a>
-        <p class="note-sm">Email: spyrehabandperforamamce@gmail.com</p>
-      </div>
+
+      <form class="enquiry-form" id="enquiryForm" novalidate>
+        <label>
+          Name
+          <input type="text" name="name" id="enqName" placeholder="Your full name" autocomplete="name" required>
+          <span class="err" id="errName"></span>
+        </label>
+
+        <label>
+          Contact Number
+          <input type="tel" name="phone" id="enqPhone" placeholder="+91 98765 43210" autocomplete="tel" required>
+          <span class="err" id="errPhone"></span>
+        </label>
+
+        <label>
+          Service Looking For
+          <select name="service" id="enqService" required>
+            <option value="">Select a service</option>
+            <option value="Strength and Conditioning">Strength and Conditioning</option>
+            <option value="Physiotherapy">Physiotherapy</option>
+            <option value="Yoga">Yoga</option>
+            <option value="Sports Rehab">Sports Rehab</option>
+            <option value="Return to Sport">Return to Sport</option>
+            <option value="Injury Prevention">Injury Prevention</option>
+            <option value="Sports Massage">Sports Massage</option>
+            <option value="Cupping & Needling">Cupping &amp; Needling</option>
+            <option value="Geriatric Strengthening">Geriatric Strengthening</option>
+            <option value="Neuro Physiotherapy">Neuro Physiotherapy</option>
+            <option value="Post-Op Care">Post-Op Care</option>
+            <option value="Home Care">Home Care</option>
+            <option value="Athlete Testing & Monitoring">Athlete Testing &amp; Monitoring</option>
+          </select>
+          <span class="err" id="errService"></span>
+        </label>
+
+        <button type="submit" class="btn btn-signal">Submit Quick Enquiry</button>
+
+        <div class="done" id="enqDone" hidden>
+          <pre id="enqSummary"></pre>
+          <div class="done-actions">
+            <a class="btn btn-wa" id="enqWaLink" href="#" target="_blank" rel="noopener">Send via WhatsApp</a>
+          </div>
+        </div>
+      </form>
     </div>
   </section>
 </main>
 
-<a class="wa-float" href="https://wa.me/918506907160?text=Hi%20Spy%20Performance%2C%20I%27d%20like%20to%20book%20an%20assessment." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></svg>Chat on WhatsApp</a>
-
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Spy Performance · Strength &amp; Conditioning · Physiotherapy · Yoga</span>
-    <span>Call +91 85069 07160 · +91 72869 06307</span>
+    <span>© Spy Performance. All rights reserved.</span>
+    <span>No. 419, 7th Cross, 2nd Floor · +91 85069 07160</span>
   </div>
 </footer>
 
+<a class="wa-float" href="https://wa.me/918506907160?text=Hi%20Spy%20Performance%2C%20I%27d%20like%20to%20book%20an%20assessment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.46-8.44ZM12.08 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.87 9.89Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
 <script>
-(function(){
-  var btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
-  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'Close':'Menu';});
-  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded',false);btn.textContent='Menu';}});
-  var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');
-  document.querySelectorAll('.gal').forEach(function(b){b.addEventListener('click',function(){
-    var im=b.querySelector('img');lbImg.src=b.dataset.full;lbImg.alt=im.alt;
-    try{lb.showModal();}catch(x){window.open(b.dataset.full,'_blank');}
-  });});
-  document.getElementById('lbClose').addEventListener('click',function(){lb.close();});
-  lb.addEventListener('click',function(e){if(e.target===lb||e.target===lbImg)lb.close();});
-  document.getElementById('yr').textContent=new Date().getFullYear();
+  // Mobile menu
+  const menuBtn = document.getElementById("menuBtn");
+  const nav = document.getElementById("nav");
+  menuBtn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(open));
+  });
+  nav.querySelectorAll("a").forEach((a) => {
+    a.addEventListener("click", () => {
+      nav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    });
+  });
 
-})();
+  // Ensure hero video attempts autoplay cleanly on load
+  const heroVideo = document.getElementById("heroVideo");
+  if (heroVideo) {
+    heroVideo.muted = true;
+    const playPromise = heroVideo.play();
+    if (playPromise && typeof playPromise.catch === "function") {
+      playPromise.catch(() => {
+        const resume = () => {
+          heroVideo.play().catch(() => {});
+          window.removeEventListener("pointerdown", resume);
+          window.removeEventListener("scroll", resume);
+        };
+        window.addEventListener("pointerdown", resume, { once: true });
+        window.addEventListener("scroll", resume, { once: true });
+      });
+    }
+  }
+
+  // Lightbox
+  const lb = document.getElementById("lb");
+  const lbImg = document.getElementById("lbImg");
+  const lbClose = document.getElementById("lbClose");
+  document.querySelectorAll(".gal").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const img = btn.querySelector("img");
+      lbImg.src = btn.dataset.full || img.src;
+      lbImg.alt = img.alt;
+      if (typeof lb.showModal === "function") lb.showModal();
+    });
+  });
+  lbClose.addEventListener("click", () => lb.close());
+  lb.addEventListener("click", (e) => {
+    if (e.target === lb) lb.close();
+  });
+
+  // Quick Enquiry (Name, Contact Number, Service)
+  const form = document.getElementById("enquiryForm");
+  const nameInput = document.getElementById("enqName");
+  const phoneInput = document.getElementById("enqPhone");
+  const serviceInput = document.getElementById("enqService");
+  const errName = document.getElementById("errName");
+  const errPhone = document.getElementById("errPhone");
+  const errService = document.getElementById("errService");
+  const doneBox = document.getElementById("enqDone");
+  const summaryEl = document.getElementById("enqSummary");
+  const waLink = document.getElementById("enqWaLink");
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    errName.textContent = "";
+    errPhone.textContent = "";
+    errService.textContent = "";
+
+    const name = nameInput.value.trim();
+    const phone = phoneInput.value.trim();
+    const service = serviceInput.value;
+    let valid = true;
+
+    if (!name) {
+      errName.textContent = "Please enter your name.";
+      valid = false;
+    }
+    if (!phone || phone.replace(/\D/g, "").length < 7) {
+      errPhone.textContent = "Please enter a valid contact number.";
+      valid = false;
+    }
+    if (!service) {
+      errService.textContent = "Please select a service.";
+      valid = false;
+    }
+    if (!valid) return;
+
+    const text = `Quick Enquiry - Spy Performance\nName: ${name}\nContact: ${phone}\nService: ${service}`;
+    summaryEl.textContent = text;
+    waLink.href = `https://wa.me/918506907160?text=${encodeURIComponent(text)}`;
+    doneBox.hidden = false;
+  });
 </script>
-
-</body></html>
+</body>
+</html>
